@@ -14,16 +14,16 @@ const favoriteGames = computed(() => store.favorites);
     <ItemCard v-for="joc in favoriteGames" :key="joc.id" :item="joc">
       <template #actions>
         <button @click="store.removeFavorite(joc.id)">
-          ❌ Treure de Favorits
+          Treure de Favorits
         </button>
       </template>
     </ItemCard>
   </div>
 </template>
 <style scoped>
-    .results-grid {
+.results-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   gap: 30px;
   margin-top: 50px;
 }

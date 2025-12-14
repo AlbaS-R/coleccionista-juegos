@@ -1,7 +1,6 @@
 import { ref } from "vue";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-
 const GEMINI_KEY = import.meta.env.VITE_GEMINI_KEY;
 if (!GEMINI_KEY) {
   console.error("GEMINI_KEY no definida. La IA no funcionarà.");
